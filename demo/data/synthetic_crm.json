@@ -1,0 +1,49 @@
+{
+ "_note": "SYNTHETIC. All names and addresses are fictional (.example domains).",
+ "version": 2,
+ "records": [
+  {
+   "outreach_id": "out-001",
+   "outlet": "Lantern Hour Podcast",
+   "contact_email": "host@lanternhour.example",
+   "associated_addresses": [],
+   "outreach_status": "pitched_waiting",
+   "touches_sent": 1
+  },
+  {
+   "outreach_id": "out-002",
+   "outlet": "Harbor Light Radio",
+   "contact_email": "desk@harborlight.example",
+   "associated_addresses": [],
+   "outreach_status": "closed_declined",
+   "touches_sent": 1
+  },
+  {
+   "outreach_id": "out-003",
+   "outlet": "Cedar Row Review",
+   "contact_email": "editor@cedarrow.example",
+   "associated_addresses": [
+    "booking@cedarrow.example"
+   ],
+   "outreach_status": "never_contact_again",
+   "touches_sent": 2
+  },
+  {
+   "outreach_id": "out-004",
+   "outlet": "Northfield Gazette",
+   "contact_email": "news@northfield.example",
+   "associated_addresses": [],
+   "outreach_status": "replied_interested",
+   "touches_sent": 1
+  },
+  {
+   "outreach_id": "out-005",
+   "outlet": "Pay Desk Radio",
+   "contact_email": "guests@paydesk.example",
+   "associated_addresses": [],
+   "outreach_status": "closed_pay_to_appear",
+   "touches_sent": 1
+  }
+ ],
+ "change_log": []
+}

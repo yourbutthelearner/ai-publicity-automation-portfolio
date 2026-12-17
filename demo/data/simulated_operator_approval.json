@@ -1,0 +1,15 @@
+{
+ "_note": "SIMULATED operator decisions. In production these are exact-text approvals given in chat.",
+ "approved_by": "demo-operator (simulated)",
+ "approved_ids": [
+  "c01",
+  "c02",
+  "c03",
+  "c13",
+  "c16",
+  "c17"
+ ],
+ "declined_ids": [
+  "c15"
+ ]
+}
